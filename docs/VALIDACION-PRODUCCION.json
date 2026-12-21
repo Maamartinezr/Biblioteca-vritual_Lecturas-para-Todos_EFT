@@ -1,0 +1,59 @@
+{
+  "executedAt": "2026-12-21T02:33:08.452Z",
+  "totalTests": 9,
+  "totalPassed": 9,
+  "totalFailed": 0,
+  "totalPending": 0,
+  "totalSkipped": 0,
+  "totalDuration": 25358,
+  "cypressVersion": "15.21.2",
+  "browserName": "electron",
+  "specs": [
+    {
+      "name": "cypress\\production\\community.cy.js",
+      "tests": [
+        {
+          "title": "Comunidades en la versión de entrega > muestra Nosotros, sus imágenes y el acceso a las cuatro comunidades",
+          "state": "passed"
+        },
+        {
+          "title": "Comunidades en la versión de entrega > envía una solicitud simulada en móvil y mantiene la biblioteca de consulta",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "name": "cypress\\production\\delivery.cy.js",
+      "tests": [
+        {
+          "title": "Validación de la compilación de entrega > inicia el mock antes de mostrar indicadores y consume REST y GraphQL en producción",
+          "state": "passed"
+        },
+        {
+          "title": "Validación de la compilación de entrega > filtra un máximo de 10 por género y busca título, autor e ISBN",
+          "state": "passed"
+        },
+        {
+          "title": "Validación de la compilación de entrega > abre una ruta profunda, recarga y presenta ejemplares, usuarios y fechas",
+          "state": "passed"
+        },
+        {
+          "title": "Validación de la compilación de entrega > consulta usuarios y préstamos sin ofrecer operaciones de administración",
+          "state": "passed"
+        },
+        {
+          "title": "Validación de la compilación de entrega > permite navegar y consultar sin desbordamiento en movil",
+          "state": "passed"
+        },
+        {
+          "title": "Validación de la compilación de entrega > permite navegar y consultar sin desbordamiento en tableta",
+          "state": "passed"
+        },
+        {
+          "title": "Validación de la compilación de entrega > permite navegar y consultar sin desbordamiento en escritorio",
+          "state": "passed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "lecturas-para-todos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "lint": "eslint .",
+    "test": "jest",
+    "test:coverage": "jest --coverage --runInBand --json --outputFile=coverage/unit-tests.json",
+    "e2e": "cypress run",
+    "e2e:open": "cypress open",
+    "dev:coverage": "vite --mode coverage --host 127.0.0.1 --port 5174 --strictPort",
+    "e2e:coverage": "start-server-and-test \"pnpm dev:coverage\" http://127.0.0.1:5174 \"pnpm e2e:verify\"",
+    "e2e:verify": "node scripts/clean-e2e.cjs && cypress run && nyc check-coverage",
+    "reports:verify": "node scripts/verify-reports.mjs",
+    "preview:validation": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "validate:production": "start-server-and-test \"pnpm preview:validation\" http://127.0.0.1:4173 \"pnpm validate:browser\"",
+    "validate:browser": "cypress run --config-file cypress.production.config.js",
+    "validate:delivery": "node scripts/validate-delivery.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/playfair-display": "^5.2.8",
+    "@reduxjs/toolkit": "^2.11.0",
+    "graphql": "^16.12.0",
+    "msw": "^2.12.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-redux": "^9.2.0",
+    "react-router": "^7.9.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@babel/preset-react": "^7.28.0",
+    "@cypress/code-coverage": "^4.1.3",
+    "@eslint/js": "^9.39.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "babel-jest": "^30.2.0",
+    "cypress": "^15.0.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "globals": "^16.5.0",
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "jest-fixed-jsdom": "^0.0.11",
+    "nyc": "^18.0.0",
+    "start-server-and-test": "^3.0.13",
+    "tailwindcss": "^4.1.0",
+    "vite": "^7.2.0",
+    "vite-plugin-istanbul": "^9.0.1"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

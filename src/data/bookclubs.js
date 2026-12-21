@@ -1,0 +1,105 @@
+export const bookclubs = [
+  {
+    id: 'orbita-literaria',
+    number: '01',
+    name: 'Órbita Literaria',
+    category: 'Ciencia ficción',
+    tone: 'sage',
+    slogan: 'Más allá de las páginas, hacia otros mundos.',
+    description:
+      'Un club para explorar universos futuristas, viajes espaciales, inteligencia artificial, distopías y los límites de la imaginación.',
+    audience: 'Para quienes disfrutan imaginando futuros posibles y descubriendo otros mundos.',
+    books: [
+      'Dune — Frank Herbert',
+      'Fundación — Isaac Asimov',
+      'Fahrenheit 451 — Ray Bradbury',
+      'El problema de los tres cuerpos — Liu Cixin',
+    ],
+    activities: [
+      'Debates sobre futuros posibles',
+      'Análisis de personajes',
+      'Conversaciones sobre tecnología y sociedad',
+      'Exploración de universos de ciencia ficción',
+    ],
+    image: '/community/orbita-literaria.jpeg',
+    imageAlt: 'Paisaje de ciencia ficción con un astronauta, una cápsula y un gran planeta',
+  },
+  {
+    id: 'salon-austen',
+    number: '02',
+    name: 'El Salón de Austen',
+    category: 'Literatura de Jane Austen',
+    tone: 'rose',
+    slogan: 'Entre cartas, bailes y grandes historias.',
+    description:
+      'Una comunidad dedicada a descubrir y analizar el universo de Jane Austen: sus personajes, romances, ironías, convenciones sociales y críticas a la sociedad de su época.',
+    audience: 'Para lectores que quieren compartir tertulias sobre Jane Austen y sus personajes.',
+    books: ['Orgullo y prejuicio', 'Sentido y sensibilidad', 'Emma', 'Persuasión'],
+    activities: [
+      'Tertulias literarias',
+      'Análisis de personajes',
+      'Encuentros temáticos de época',
+      'Conversaciones sobre adaptaciones cinematográficas',
+    ],
+    image: '/community/salon-austen.png',
+    imageAlt: 'Cuadro rosa de Persuasión de Jane Austen con una silueta y motivos florales',
+  },
+  {
+    id: 'english-reading-room',
+    number: '03',
+    name: 'The English Reading Room',
+    category: 'Literatura inglesa',
+    tone: 'mustard',
+    slogan: 'Clásicos que nunca dejan de contar historias.',
+    description:
+      'Un espacio para explorar la riqueza de la literatura inglesa, desde sus clásicos hasta obras modernas, descubriendo autores, movimientos literarios y distintas formas de narrar.',
+    audience: 'Para quienes quieren descubrir clásicos ingleses y nuevas formas de narrar.',
+    note: 'No es obligatorio saber inglés. Las lecturas pueden realizarse en español o en su idioma original.',
+    books: [
+      'Jane Eyre — Charlotte Brontë',
+      'Cumbres borrascosas — Emily Brontë',
+      'Oliver Twist — Charles Dickens',
+      '1984 — George Orwell',
+    ],
+    activities: [
+      'Lectura comparada',
+      'Exploración de autores',
+      'Análisis de movimientos literarios',
+      'Conversaciones sobre narrativa inglesa',
+    ],
+    image: '/community/english-reading-room.jpg',
+    imageAlt: 'Mesa de té junto a una ventana, con un libro y un autobús rojo al fondo',
+  },
+  {
+    id: 'mentes-curiosas',
+    number: '04',
+    name: 'Mentes Curiosas',
+    category: 'Ciencia e investigación',
+    tone: 'terracotta',
+    slogan: 'Preguntar, investigar y descubrir.',
+    description:
+      'Un club para lectores interesados en comprender el mundo mediante la ciencia, la investigación, los descubrimientos y el pensamiento crítico.',
+    audience: 'Para personas curiosas que quieren conversar sobre ciencia y divulgación.',
+    books: [
+      'Cosmos — Carl Sagan',
+      'Una breve historia de casi todo — Bill Bryson',
+      'El gen egoísta — Richard Dawkins',
+      'El mundo y sus demonios — Carl Sagan',
+    ],
+    activities: [
+      'Conversaciones sobre descubrimientos científicos',
+      'Análisis de libros de divulgación',
+      'Intercambio de investigaciones',
+      'Debates sobre avances tecnológicos',
+    ],
+    image: '/community/mentes-curiosas.jpeg',
+    imageAlt: 'Ilustración de una silueta humana con símbolos de ciencia, una bombilla y un microscopio',
+  },
+];
+
+export const readerExperiences = [
+  { id: 'comenzando', label: 'Estoy comenzando a leer.' },
+  { id: 'ocasional', label: 'Leo ocasionalmente.' },
+  { id: 'frecuente', label: 'Soy un lector frecuente.' },
+  { id: 'apasionado', label: 'La lectura es una de mis grandes pasiones.' },
+];

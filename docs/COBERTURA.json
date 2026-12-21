@@ -1,0 +1,81 @@
+{
+  "unit": {
+    "files": 44,
+    "minimum": 90,
+    "metrics": {
+      "lines": {
+        "total": 264,
+        "covered": 257,
+        "skipped": 0,
+        "pct": 97.34
+      },
+      "statements": {
+        "total": 296,
+        "covered": 289,
+        "skipped": 0,
+        "pct": 97.63
+      },
+      "functions": {
+        "total": 134,
+        "covered": 131,
+        "skipped": 0,
+        "pct": 97.76
+      },
+      "branches": {
+        "total": 127,
+        "covered": 127,
+        "skipped": 0,
+        "pct": 100
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": 100
+      }
+    }
+  },
+  "e2e": {
+    "files": 43,
+    "minimum": 51,
+    "metrics": {
+      "lines": {
+        "total": 311,
+        "covered": 305,
+        "skipped": 0,
+        "pct": 98.07
+      },
+      "statements": {
+        "total": 370,
+        "covered": 363,
+        "skipped": 0,
+        "pct": 98.1
+      },
+      "functions": {
+        "total": 142,
+        "covered": 140,
+        "skipped": 0,
+        "pct": 98.59
+      },
+      "branches": {
+        "total": 106,
+        "covered": 100,
+        "skipped": 0,
+        "pct": 94.33
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": 100
+      }
+    }
+  },
+  "executedAt": "2026-12-21T02:13:28.994Z",
+  "tests": {
+    "unit": 58,
+    "unitSuites": 8,
+    "e2e": 20,
+    "e2eSpecs": 4
+  }
+}

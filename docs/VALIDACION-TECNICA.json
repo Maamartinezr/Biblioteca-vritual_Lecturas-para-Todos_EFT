@@ -1,0 +1,111 @@
+{
+  "executedAt": "2026-12-21T02:47:35.990Z",
+  "checks": [
+    {
+      "name": "Datos: identificadores únicos y relaciones válidas",
+      "status": "aprobado"
+    },
+    {
+      "name": "Colección: 30 títulos, 89 ejemplares, 16 prestados y 73 disponibles",
+      "status": "aprobado"
+    },
+    {
+      "name": "ISBN-13 de ejemplo: formato y dígitos verificadores válidos",
+      "status": "aprobado"
+    },
+    {
+      "name": "Filtros: límite por género y búsqueda antes de limitar",
+      "status": "aprobado"
+    },
+    {
+      "name": "Recursos: portadas locales, reemplazo, logo y worker disponibles",
+      "status": "aprobado"
+    },
+    {
+      "name": "Contraste: textos secundarios sobre crema, blanco y paneles claros",
+      "status": "aprobado"
+    },
+    {
+      "name": "Producción: compilación presente, worker y fuentes locales sin instrumentación",
+      "status": "aprobado"
+    },
+    {
+      "name": "Rubrica: React Router, Redux, Tailwind, mocks y herramientas de pruebas configuradas",
+      "status": "aprobado"
+    },
+    {
+      "name": "Cobertura: cuatro métricas superiores a las metas y ejecución completa",
+      "status": "aprobado"
+    },
+    {
+      "name": "Comunidades: cuatro propuestas ficticias e imágenes locales disponibles",
+      "status": "aprobado"
+    },
+    {
+      "name": "Producción: todos los recorridos finales aprobados sin omisiones",
+      "status": "aprobado"
+    },
+    {
+      "name": "Documentación: archivos de entrega y enlaces locales existentes",
+      "status": "aprobado"
+    }
+  ],
+  "contrast": [
+    {
+      "name": "Encabezados pequeños y enlace de retorno",
+      "foreground": "#264653",
+      "background": "#f4f1ea",
+      "ratio": 8.94
+    },
+    {
+      "name": "Textos secundarios generales",
+      "foreground": "#63716c",
+      "background": "#f4f1ea",
+      "ratio": 4.53
+    },
+    {
+      "name": "Texto secundario en tarjetas blancas",
+      "foreground": "#63716c",
+      "background": "#fff",
+      "ratio": 5.11
+    },
+    {
+      "name": "Textos del indicador de disponibles",
+      "foreground": "#264653",
+      "background": "#e6ede6",
+      "ratio": 8.46
+    },
+    {
+      "name": "Autor de la cita editorial",
+      "foreground": "#264653",
+      "background": "#ede9df",
+      "ratio": 8.31
+    },
+    {
+      "name": "Botón principal",
+      "foreground": "#fff",
+      "background": "#264653",
+      "ratio": 10.08
+    },
+    {
+      "name": "Botón principal al pasar el puntero",
+      "foreground": "#fff",
+      "background": "#52796f",
+      "ratio": 4.86
+    },
+    {
+      "name": "Estado disponible",
+      "foreground": "#365b4b",
+      "background": "#e6ede6",
+      "ratio": 6.4
+    },
+    {
+      "name": "Estado sin disponibilidad",
+      "foreground": "#823f36",
+      "background": "#f6e8e9",
+      "ratio": 6.5
+    }
+  ],
+  "total": 12,
+  "passed": 12
+}
